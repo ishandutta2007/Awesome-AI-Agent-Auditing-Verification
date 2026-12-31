@@ -128,6 +128,9 @@ The sector remains **highly fragmented** across specialized pure-play LLM evalua
 20. **[Rebuff](https://github.com/protectai/rebuff)** [![Stars](https://img.shields.io/github/stars/protectai/rebuff?style=social&color=white)](https://github.com/protectai/rebuff/stargazers)  
     Self-hardening prompt injection detector and defense layer using heuristic checks, vector database canary tokens, and LLM-based verification for agent inputs.
 
+21. **[NeoMundi Evidence Gateway](https://github.com/neomundi-io/neomundi-evidence-gateway)** [![Stars](https://img.shields.io/github/stars/neomundi-io/neomundi-evidence-gateway?style=social&color=white)](https://github.com/neomundi-io/neomundi-evidence-gateway/stargazers)  
+   Checks the integrity of exported AI runtime evidence archives against a published specification and conformance corpus.
+
 ---
 
 ## 🛠️ Recommended Architecture & Workflows
